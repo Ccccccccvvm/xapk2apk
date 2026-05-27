@@ -1,0 +1,16 @@
+# 不上传 XAPK/APK 样本（体积大、含第三方版权内容）
+*.xapk
+*.apk
+*.apks
+*.apkm
+
+# WSL / Windows 下载产生的 ADS 标记文件
+*:Zone.Identifier
+*.Identifier
+
+# Python
+__pycache__/
+*.pyc
+
+# 工具缓存
+.cache/
